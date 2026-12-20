@@ -1,6 +1,6 @@
 # ien — Text AI on Gemma 3 270M
 
-**ien** — a lightweight text AI built on **Gemma 3 270M Instruct + LoRA**. It can hold conversations, answer questions, and search for information via `[SEARCH: query]`.
+**ien** — a lightweight text AI built on **Gemma 3 270M Instruct + LoRA**. It can hold conversations, answer questions, and search for information via `[SEARCH: query]`For example, [SEARCH: how many days are in a year?].
 
 **🌐 Web version (Hugging Face Space):** https://huggingface.co/spaces/Xhom206/ien-ai
 
