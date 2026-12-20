@@ -1,5 +1,3 @@
-Here's the English translation:
-
 # ien — Text AI on Gemma 3 270M
 
 **ien** — a lightweight text AI built on **Gemma 3 270M Instruct + LoRA**. It can hold conversations, answer questions, and search for information via `[SEARCH: query]`.
