@@ -59,4 +59,3 @@ The `ien-ai` Space uses Gradio + ZeroGPU:
 ## Links
 
 - Web version: https://huggingface.co/spaces/Xhom206/ien-ai
-- GitHub (AVX CODE — terminal version): https://github.com/Xhom206/AVX-Codeai
